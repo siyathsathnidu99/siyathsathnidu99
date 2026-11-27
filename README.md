@@ -34,7 +34,7 @@ A SOC-style console that scores every user from 0 to 100 on how unusual their be
 - Automated tests and **CI/CD** with GitHub Actions
 
 [![Repo](https://img.shields.io/badge/View%20the%20code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/siyathsathnidu99/ai-powered-insider-threat-detection)
-[![Live demo](https://img.shields.io/badge/Live%20demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://ai-powered-insider-threat-detection-fyapnwcnrfefltiznasjvx.streamlit.app)
+[![Live demo](https://img.shields.io/badge/Live%20demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://siyath-insider-threat-detection.streamlit.app)
 
 </td></tr>
 </table>
