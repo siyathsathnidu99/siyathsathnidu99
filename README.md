@@ -9,6 +9,9 @@
 ![Profile views](https://komarev.com/ghpvc/?username=siyathsathnidu99&label=Profile%20views&color=0e75b6&style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Blue%20Team%20%7C%20SOC%20%7C%20AI%20Security-0d1117?style=for-the-badge&logo=hackthebox&logoColor=7ee787)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-siyathsathnidu-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/siyathsathnidu)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Siyaththennagamage2004@gmail.com)
+
 </div>
 
 ---
@@ -17,63 +20,86 @@
 
 - I study and practise **cybersecurity**, with a focus on detecting threats before they become incidents.
 - I am building an **AI-powered insider threat detection system**: unsupervised ML, explainable alerts and a live SOC-style dashboard.
-- I like learning by building: labs, detection projects and clear write-ups.
+- BSc (Hons) Cyber Security (Top-Up), Birmingham City University (Horizon Campus, Sri Lanka).
+- Pearson BTEC Level 5 HND in Cyber Security, Nebula Institute of Technology.
+- Network Operations Center (NOC) intern at **Sri Lanka Telecom (SLT)**, Jan to Jul 2026.
+- Based in Ganemulla, Sri Lanka.
 
-## Featured project
+---
 
-<table>
-<tr><td>
+## Skills
+
+| Domain | Tools / Topics |
+|---|---|
+| **Offensive Security** | Ethical hacking, reconnaissance, vulnerability assessment |
+| **Defensive / SOC** | Network monitoring, fault handling (NOC), insider-threat detection |
+| **Forensics & Malware** | Digital forensics, malware analysis, VirusTotal API, PE-file features |
+| **Networking** | Network security, telecom NOC operations |
+| **Programming** | Python, Flask, HTML, CSS, JavaScript (basic) |
+| **ML for Security** | Random Forest, unsupervised anomaly detection |
+| **Governance** | Risk management, GDPR-aware design |
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+---
+
+## Featured Projects
 
 ### AI-Powered Insider Threat Detection
+`Python` · [View repo](https://github.com/siyathsathnidu99/ai-powered-insider-threat-detection)
 
-A SOC-style console that scores every user from 0 to 100 on how unusual their behaviour is, explains each alert, and lets an analyst investigate.
+A SOC-style console that scores users from 0 to 100 on how unusual their behaviour is, with explanations and investigation tools for analysts.
 
-- Six unsupervised models: Isolation Forest, One-Class SVM, Autoencoder, Mahalanobis and more
-- Explainability with **SHAP** and **LIME**
-- Real-time monitor, attack simulation, entity graph and case management
-- Automated tests and **CI/CD** with GitHub Actions
+### MDAML: Real-Time Malware Detection Web App
+`Python` `Flask` `Machine Learning` `VirusTotal API`
 
-[![Repo](https://img.shields.io/badge/View%20the%20code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/siyathsathnidu99/ai-powered-insider-threat-detection)
-[![Live demo](https://img.shields.io/badge/Live%20demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://siyath-insider-threat-detection.streamlit.app)
+Detects malware using a **Random Forest** model on PE-file features plus **VirusTotal API** lookups. Reported **99% accuracy**, with a simple interface for experts and general users, designed with GDPR compliance in mind.
 
-</td></tr>
-</table>
+### Tomato Greenhouse Automation System
+`IoT`
 
-## Toolbox
+Monitors soil moisture and automates irrigation to save water and improve plant health.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali](https://img.shields.io/badge/Kali-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+---
 
-## What I work on
+## Education & Experience
 
-| Area | What it means to me |
-|---|---|
-| Threat detection | Finding abnormal behaviour in logs with ML and rules |
-| Security operations | Triage, investigation, case notes, reporting |
-| Network security | Traffic analysis, IDS/IPS ideas, hardening |
-| Secure engineering | Tests, CI/CD, safe defaults, responsible disclosure |
+| Period | Role / Qualification | Institution |
+|---|---|---|
+| 2026 - Present | BSc (Hons) Cyber Security (Top-Up) | Birmingham City University (Horizon Campus) |
+| Jan - Jul 2026 | Network Operations Center (NOC) Intern | Sri Lanka Telecom (SLT) |
+| 2023 - 2025 | Pearson BTEC Level 5 HND in Cyber Security | Nebula Institute of Technology |
 
-## My contribution graph in 3D
+---
+
+## Currently Working Toward
+
+- [ ] Hands-on labs on TryHackMe and Hack The Box
+- [ ] Home SOC lab: pfSense + Snort/Suricata + Wazuh SIEM
+- [ ] Entry-level security certification (Security+ / CC)
+- [ ] Publishing lab write-ups and tools on this GitHub
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
-![3D contribution graph](profile-3d-contrib/profile-night-view.svg)
+![Stats](https://github-readme-stats.vercel.app/api?username=siyathsathnidu99&show_icons=true&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=siyathsathnidu99&layout=compact&theme=github_dark&hide_border=true)
 
 </div>
 
-## Let's connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-siyathsathnidu99-181717?style=for-the-badge&logo=github)](https://github.com/siyathsathnidu99)
+---
 
 <div align="center">
 
-*"Security is not a product, it is a process."*
+**Open to entry-level SOC, network security and cyber security roles and internships.**
 
 </div>
